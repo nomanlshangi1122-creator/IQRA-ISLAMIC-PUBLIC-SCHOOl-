@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IQRA ISLAMIC PUBLIC SCHOOL</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background-color: #2e8b57; color: white; text-align: center; padding: 20px; }
+        nav { background-color: #333; color: white; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        section { padding: 20px; text-align: center; }
+        footer { background-color: #333; color: white; text-align: center; padding: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to IQRA ISLAMIC PUBLIC SCHOOL</h1>
+        <p>Fostering Knowledge and Faith</p>
+    </header>
+    <nav>
+        <a href="#about">About Us</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#academics">Academics</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section id="home">
+        <h2>Latest News</h2>
+        <p>School reopens on [Date]. Check our events page for Ramadan activities!</p>
+        <img src="school-image.jpg" alt="School Building" style="max-width: 100%; height: auto;">
+    </section>
+    <footer>
+        <p>&copy; 2023 IQRA ISLAMIC PUBLIC SCHOOL. All rights reserved.</p>
+    </footer>
+</body>
+</html>
